@@ -3,7 +3,9 @@
 Code for:
 
 > Stallard-Olivera E, Song Y, Zhu K, Fierer N. Multi-model prediction of seasonal allergy intensities across major
-> metropolitan areas in the United States using meteorological features. *Aerobiologia* (revised manuscript, 2026).
+> metropolitan areas in the United States using meteorological features.
+
+AI disclosure: LLMs were used to refactor, organize, and comment the project's original code for clarity and accessibility.
 
 The study models daily county-level allergy intensity (a social-media proxy validated against emergency department
 visits; Stallard-Olivera & Fierer 2024) in the 143 most populous counties of the contiguous United States,
