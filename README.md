@@ -14,8 +14,11 @@ CatBoost and Elastic Net models are fitted to the total intensity and to each co
 meteorological features (M) and weather × lagged-intensity interactions (X). The models are scored against
 climatology and persistence on 2021 (test) and 2022 (holdout).
 
-<!-- TODO before release: Zenodo DOI badge and citation -->
 
+[![DOI](https://zenodo.org/badge/github/1292633423.svg)](https://doi.org/10.5281/zenodo.24709732)
+ 
+Code archived on Zenodo: version used for the revised manuscript, https://doi.org/10.5281/zenodo.24709733; all versions, https://doi.org/10.5281/zenodo.24709732.
+ 
 ## Repository layout
 
 ```
